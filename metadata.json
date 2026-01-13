@@ -1,0 +1,7 @@
+{
+  "name": "Saraswati Puja Donation Portal",
+  "description": "A dedicated platform for Saraswati Puja donations featuring a Hindi UI, automated receipt generation, a live donor wall, and devotional music player.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
